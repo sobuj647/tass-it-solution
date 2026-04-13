@@ -8,10 +8,10 @@ import OurPrograms from "../Components/OurPrograms";
 
 const HomeLayout = () => {
   return (
-    <div className="w-11/12 mx-auto">
+    <div>
       <Navbar></Navbar>
       <Banner></Banner>
-      <main className="pt-30">
+      <main className="pt-30 w-10/12 mx-auto">
         {/* Features-section */}
         <section className="p-3">
           <Features></Features>
@@ -63,7 +63,7 @@ const HomeLayout = () => {
       </main>
 
       {/* Footer section */}
-      <Footer></Footer>
+      <Footer className="w-full"></Footer>
     </div>
   );
 };

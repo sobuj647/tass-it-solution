@@ -7,6 +7,7 @@ const Blog = () => {
         <Navbar></Navbar>
         <div className="h-[500px] flex justify-center items-center">
           <h1>Blog Page</h1>
+          
         </div>
         <Footer></Footer>
       </section>

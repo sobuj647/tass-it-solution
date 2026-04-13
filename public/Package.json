@@ -1,0 +1,247 @@
+{
+  "courses": [
+    {
+      "image": "https://example.com/images/web-development-course.jpg",
+      "courseName": "Web Development",
+      "price": "$250",
+      "duration": "5.5 Months",
+      "enrolledStudents": 1710,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://greenitlearning.com/enroll/web-development"
+      },
+      "instructor": {
+        "name": "Minhaz Faisal",
+        "title": "Full Stack Web Development Mentor",
+        "experience": "Experienced professional in Full Stack Development"
+      },
+      "overview": "Learn to build modern, responsive, and bug-free websites from basics to advanced full-stack development. Perfect for freelancing and career opportunities.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "JavaScript",
+        "jQuery",
+        "PHP",
+        "MySQL",
+        "WordPress Customization",
+        "Theme Development"
+      ],
+      "projects": [
+        "E-commerce websites",
+        "News portals",
+        "Portfolios",
+        "Business websites",
+        "Blogs",
+        "Fully responsive websites with testing, debugging & deployment"
+      ],
+      "keyHighlights": [
+        "Clean coding standards",
+        "Static & dynamic websites",
+        "Project-based learning",
+        "Documentation & AI tools practice",
+        "Portfolio-ready final projects"
+      ],
+      "callToAction": "Join Green IT & Learning Center and become a skilled web developer!"
+    },
+    {
+      "image": "https://example.com/images/video-editing.jpg",
+      "courseName": "Video Editing",
+      "price": "$200",
+      "duration": "3 Months",
+      "enrolledStudents": 850,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://greenitlearning.com/enroll/video-editing"
+      },
+      "instructor": {
+        "name": "Rahim Uddin",
+        "title": "Professional Video Editor",
+        "experience": "5+ years in video production and editing"
+      },
+      "overview": "Learn to create professional videos, edit like a pro, and master tools like Adobe Premiere Pro and After Effects.",
+      "technologies": [
+        "Adobe Premiere Pro",
+        "After Effects",
+        "Final Cut Pro",
+        "DaVinci Resolve"
+      ],
+      "projects": [
+        "YouTube videos",
+        "Social media ads",
+        "Short films",
+        "Promotional videos"
+      ],
+      "keyHighlights": [
+        "Hands-on training",
+        "Project-based learning",
+        "Portfolio-ready projects",
+        "Industry-standard tools"
+      ],
+      "callToAction": "Join Green IT & Learning Center and become a skilled video editor!"
+    },
+    {
+      "image": "https://example.com/images/digital-marketing.jpg",
+      "courseName": "Digital Marketing",
+      "price": "$180",
+      "duration": "4 Months",
+      "enrolledStudents": 920,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://greenitlearning.com/enroll/digital-marketing"
+      },
+      "instructor": {
+        "name": "Sadia Ahmed",
+        "title": "Digital Marketing Expert",
+        "experience": "7+ years in SEO, Social Media & PPC"
+      },
+      "overview": "Master digital marketing including SEO, social media marketing, email campaigns, and paid ads.",
+      "technologies": [
+        "SEO",
+        "Google Ads",
+        "Facebook Ads",
+        "Email Marketing",
+        "Analytics"
+      ],
+      "projects": [
+        "Social media campaigns",
+        "Email campaigns",
+        "SEO optimization",
+        "PPC ads"
+      ],
+      "keyHighlights": [
+        "Hands-on practice",
+        "Real business projects",
+        "Freelancing tips",
+        "Portfolio-ready campaigns"
+      ],
+      "callToAction": "Join Green IT & Learning Center and become a certified digital marketer!"
+    },
+    {
+      "image": "https://example.com/images/guitar-course.jpg",
+      "courseName": "Guitar Learning",
+      "price": "$120",
+      "duration": "4 Months",
+      "enrolledStudents": 980,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://musicacademy.com/enroll/guitar-learning"
+      },
+      "instructor": {
+        "name": "Rahim Hasan",
+        "title": "Professional Guitar Instructor",
+        "experience": "8+ years of experience in teaching acoustic & electric guitar"
+      },
+      "overview": "Learn guitar from beginner to advanced level. Master chords, strumming, fingerstyle, and play your favorite songs confidently.",
+      "technologies": [
+        "Basic Chords",
+        "Barre Chords",
+        "Strumming Patterns",
+        "Fingerstyle Techniques",
+        "Music Theory Basics",
+        "Scales & Improvisation",
+        "Acoustic Guitar",
+        "Electric Guitar"
+      ],
+      "projects": [
+        "Play popular songs",
+        "Fingerstyle performances",
+        "Chord progression practice",
+        "Solo guitar pieces",
+        "Live performance preparation"
+      ],
+      "keyHighlights": [
+        "Step-by-step learning",
+        "Hands-on practice sessions",
+        "Song-based learning",
+        "Music theory explained simply",
+        "Performance-ready skills"
+      ],
+      "callToAction": "Join now and start your journey to become a skilled guitarist!"
+    },
+    {
+      "image": "https://example.com/images/casio-piano-course.jpg",
+      "courseName": "Casio Piano Learning",
+      "price": "$150",
+      "duration": "4.5 Months",
+      "enrolledStudents": 1250,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://musicacademy.com/enroll/casio-piano"
+      },
+      "instructor": {
+        "name": "Sabbir Ahmed",
+        "title": "Professional Keyboard & Piano Instructor",
+        "experience": "10+ years of experience in Casio keyboard and digital piano training"
+      },
+      "overview": "Learn to play Casio piano from beginner to advanced level. Understand chords, scales, rhythm, and play songs with both hands confidently.",
+      "technologies": [
+        "Basic Notes & Scales",
+        "Major & Minor Chords",
+        "Chord Progressions",
+        "Rhythm & Timing",
+        "Both Hand Coordination",
+        "Casio Keyboard Functions",
+        "Auto Accompaniment",
+        "Song Playing Techniques"
+      ],
+      "projects": [
+        "Play beginner to advanced songs",
+        "Practice chord-based songs",
+        "Two-hand coordination exercises",
+        "Live performance practice",
+        "Create your own melodies"
+      ],
+      "keyHighlights": [
+        "Beginner-friendly lessons",
+        "Step-by-step guidance",
+        "Song-based learning method",
+        "Hands-on practice sessions",
+        "Performance-ready skills"
+      ],
+      "callToAction": "Join now and become a skilled Casio piano player!"
+    },
+    {
+      "image": "https://example.com/images/electronic-drum-pad.jpg",
+      "courseName": "Electronic Drum Pad Learning",
+      "price": "$100",
+      "duration": "3 Months",
+      "enrolledStudents": 750,
+      "enrollButton": {
+        "text": "Enroll Now",
+        "link": "https://musicacademy.com/enroll/electronic-drum-pad"
+      },
+      "instructor": {
+        "name": "Rakib Hossain",
+        "title": "Professional Drum & Percussion Instructor",
+        "experience": "8+ years of experience in electronic drums and live performances"
+      },
+      "overview": "Learn how to play electronic drum pads from beginner to advanced level. Master beats, rhythm, and live performance techniques step by step.",
+      "technologies": [
+        "Drum Pad Setup",
+        "Basic Beats & Rhythm",
+        "Timing & Counting",
+        "Fills & Transitions",
+        "Multi-pad Techniques",
+        "Sound Customization",
+        "Live Performance Skills",
+        "Playing with Backing Tracks"
+      ],
+      "projects": [
+        "Create different beat patterns",
+        "Practice live performance",
+        "Build your own drum sequences",
+        "Play along with songs",
+        "Stage performance preparation"
+      ],
+      "keyHighlights": [
+        "Beginner-friendly course",
+        "Hands-on practical sessions",
+        "Live performance focused",
+        "Step-by-step guidance",
+        "Performance-ready skills"
+      ],
+      "callToAction": "Join now and become a skilled electronic drum pad player!"
+    }
+  ]
+}

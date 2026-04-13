@@ -7,7 +7,7 @@ import BannerMarquee from "./BannerMarquee";
 
 const Banner = () => {
   return (
-    <div className="flex mt-10 ">
+    <div className="flex mt-10 w-10/12 mx-auto gap-10">
       <div>
         <div className="text-[#4d4d4d]">
           <p className="text-[20px] p-2 rounded-2xl bg-[#04bebb] inline-block">

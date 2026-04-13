@@ -1,10 +1,9 @@
 import React from "react";
 import Marquee from "react-fast-marquee";
-import {
-  MdOutlineGrass,
-  MdOutlineMarkEmailRead,
-  MdOutlineVideoLibrary,
-} from "react-icons/md";
+import { CgPiano } from "react-icons/cg";
+import { FaDrum } from "react-icons/fa";
+import { GiGuitar } from "react-icons/gi";
+import {MdOutlineVideoLibrary} from "react-icons/md";
 import { SiNodedotjs } from "react-icons/si";
 import { TiSocialFacebookCircular } from "react-icons/ti";
 
@@ -23,27 +22,33 @@ const BannerMarquee = () => {
         {/* <span>Web Development</span> */}
         <span className="flex items-center gap-2">
           <span>
-            <MdOutlineGrass className="text-4xl text-[#04bebb]" />
-          </span>
-          Graphics Design
-        </span>
-        <span className="flex items-center gap-2">
-          <span>
             <MdOutlineVideoLibrary className="text-4xl text-[#04bebb]" />
           </span>
           Video Editing
         </span>
         <span className="flex items-center gap-2">
           <span>
-            <MdOutlineMarkEmailRead className="text-4xl text-[#04bebb]" />
+            <TiSocialFacebookCircular className="text-4xl text-[#04bebb]" />
           </span>
-          Email Marketing
+          Digital Marketing
         </span>
         <span className="flex items-center gap-2">
           <span>
-            <TiSocialFacebookCircular className="text-4xl text-[#04bebb]" />
+            <GiGuitar className="text-4xl text-[#04bebb]" />
           </span>
-          Digital Marketing And Social Media Management
+          Guitar Learning
+        </span>
+        <span className="flex items-center gap-2">
+          <span>
+            <CgPiano className="text-4xl text-[#04bebb]" />
+          </span>
+          Casio Piano
+        </span>
+        <span className="flex items-center gap-2">
+          <span>
+            <FaDrum className="text-4xl text-[#04bebb]" />
+          </span>
+          Electronic Drum Pad
         </span>
       </div>
     </Marquee>
